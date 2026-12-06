@@ -16,6 +16,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -34,7 +35,8 @@ safe-outputs:
 On each scheduled or manually requested run:
 
 1. Read `notes/mona-notes.md` and `site/content/github-info.md`.
-2. Web fetch https://github.blog/latest/ and https://github.blog/changelog/.
+2. Web fetch https://github.blog/latest/, https://github.blog/changelog/, and
+   Awesome Copilot workflows at https://awesome-copilot.github.com/workflows/.
 3. Identify recent, practical updates relevant to Mona's editorial angle. Compare
    them with the current page and open `[github-info]` pull requests to avoid
    proposing updates already covered or awaiting review.
